@@ -1,2 +1,1 @@
-# B
-Jj
+sudo apt install adb -y
