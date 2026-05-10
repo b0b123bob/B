@@ -1,1 +1,1 @@
-sudo apt install adb -y
+sudo apt install adb -
